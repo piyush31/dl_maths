@@ -39,3 +39,7 @@ Thumbs.db
 
 # Project specific
 .uv/
+
+# Pycache
+__pycache__/
+**/__pycache__/
